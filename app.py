@@ -22,7 +22,7 @@ st.markdown(
 
 # 🔐 Usuarios y roles (asegurando coincidencia exacta con df['VENDEDOR'])
 USUARIOS = {
-    "admin": {"password": "admin", "vendedor": "ALL"},
+    "admin": {"password": "admin1230", "vendedor": "ALL"},
     "Guillermo": {"password": "47835765", "vendedor": "GUILLERMO"},
     "JorgeChavez": {"password": "17895862", "vendedor": "JORGE CHAVEZ"},  # corregido
     "JoseCarlos": {"password": "77298007", "vendedor": "JOSE CARLOS"},
